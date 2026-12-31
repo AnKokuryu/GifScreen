@@ -4,8 +4,9 @@ Le fichier « GifScreen Windows et Linux.zip » contient la version Windows et l
 version Linux.
 
 La liste de tout ce que fait l'application est dans « Description GifScreen.txt ».
-Mise à jour en un clic depuis un dossier de votre PC : onglet « Mises à jour » >
-« Choisir un dossier de mises à jour… », puis « Mettre à jour en un clic ».
+Mise à jour en un clic (application installée) : onglet « Mises à jour » >
+« Mettre à jour en un clic ». L'application télécharge la nouvelle version depuis
+GitHub, vérifie sa signature et l'installe : rien à télécharger à la main.
 
 OÙ TROUVER QUOI DANS L'APPLICATION
 
@@ -72,14 +73,14 @@ Windows (dans PowerShell) :  Get-FileHash "chemin du fichier"
 Linux :                      sha256sum "chemin du fichier"
 
 GifScreen Windows et Linux.zip
-  83502cdd34aecd2a949a120116862cf173c1d881b50b2cad03d440b131ba4c0c
+  6972782997cf28d122e48ed3d5c244c688da55046f38b2a75307b083d7dc372d
 GifScreen.exe
-  eacb566b72156c741514b2fc57106aa27d3208aff8b8275229978b4cc29f49ff
+  d2be9f5cd9d2d07579b5f45a99f333c16b13994ae83eb197ccc89a4ce4816d59
 GifScreen (Linux)
-  7f4d4284da0484d3c50ef19e6e4c1df72db34236076bef24c92bc9f34568138c
+  d792334b9fc2b4056456f1f831f0af9600b66e1498e888016373500dab36ca98
 
 Signature des mises à jour (vérifiée par l'application)
-  30ace820f9e878e5280c7753abf37e1ce890509395bdda2c44439694bafc9a0976b7d1c5d678f85dd92db93dad795881dc5885c9d47f6dc58ee06b84c9756909
+  b12fc1577a649f0fc1dcabab266ad733d324486e66e15574cb3cd31383302de55ce914f945eba2fba87b2024da1cc6744faeeeb4bdb8696558fbf7ab5b8ec50e
 
 Si une empreinte est différente, n'ouvrez pas le fichier.
 

@@ -113,7 +113,7 @@ Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme
 - Cinq copies automatiques des réglages au plus.
 - Déménagement : réglages, profils, détourages et GIF dans un seul fichier.
 - Installation, mise à jour et désinstallation depuis l'application.
-- Mise à jour en un clic, depuis un dossier de votre PC, avec
+- Mise à jour en un clic, depuis GitHub ou un dossier de votre PC, avec
   vérification de la signature et de l'empreinte.
 - Retour à la version d'avant.
 
@@ -138,9 +138,17 @@ Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme
 
 Le détail est dans la [notice d'installation](Installation%20GifScreen.txt), avec les empreintes SHA-256 pour vérifier le fichier.
 
+## Mettre à jour
+
+Une fois l'application installée : onglet « Mises à jour » > « Mettre à jour en un clic ». La nouvelle version est téléchargée, vérifiée puis installée toute seule.
+
 ## Licence
 
 [Gratuite, sans revente ni modification](../licence/LICENSE).
+
+## Images
+
+Les personnages des captures viennent des [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) de Microsoft (licence MIT).
 
 ## Réalisation
 

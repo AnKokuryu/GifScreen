@@ -1,0 +1,94 @@
+﻿INSTALLER GIFSCREEN 1
+
+Le fichier « GifScreen Windows et Linux.zip » contient la version Windows et la
+version Linux.
+
+La liste de tout ce que fait l'application est dans « Description GifScreen.txt ».
+Mise à jour en un clic depuis un dossier de votre PC : onglet « Mises à jour » >
+« Choisir un dossier de mises à jour… », puis « Mettre à jour en un clic ».
+
+OÙ TROUVER QUOI DANS L'APPLICATION
+
+- Vérifier les mises à jour et lire les nouveautés : onglet « Mises à jour ».
+- Installer une nouvelle version en un clic (application installée) : onglet
+  « Mises à jour » > « Vérifier les mises à jour » > « Mettre à jour maintenant ».
+- Revenir à la version d'avant (après une mise à jour) : onglet « Mises à jour ».
+- Coller une image ou des fichiers copiés : Bibliothèque > « Coller une image ».
+- Changer de PC : Général > Bibliothèque > « Emporter ses réglages ».
+- Alléger un gros GIF : « Réglages du GIF » > « Alléger » (l'original est gardé).
+- Voir la consommation : Général > Infos.
+- Reprendre d'anciens réglages : Général > Bibliothèque > « Copies automatiques ».
+- Raccourci sur le Bureau : case à côté d'« Installer », ou Général > Application.
+- Version, licences, vie privée et limites : Général > Infos.
+
+
+WINDOWS (10 ou 11, 64 bits)
+
+Installer
+1. Faites un clic droit sur le zip > « Extraire tout ».
+2. Ouvrez le dossier « GifScreen » et double-cliquez sur GifScreen.exe.
+3. Cliquez sur « Installer ».
+L'application se trouve ensuite dans le menu Démarrer : « GifScreen ».
+
+Le programme n'est pas signé. Windows peut afficher « Windows a protégé votre
+ordinateur » : vérifiez d'abord l'empreinte (voir plus bas), puis cliquez sur
+« Informations complémentaires » > « Exécuter quand même ».
+
+Mettre à jour (depuis une ancienne version ou la bêta)
+Onglet « Mises à jour » > « Vérifier les mises à jour » > « Mettre à jour
+maintenant ». Sinon : lancez le nouveau GifScreen.exe et
+cliquez sur « Mettre à jour ».
+Vos GIF et vos réglages sont conservés.
+
+Désinstaller
+Dans l'application : Général > Application > « Désinstaller… »,
+ou dans Windows : Paramètres > Applications > « GifScreen ».
+
+
+LINUX (64 bits)
+
+Il faut un affichage X11 (ou XWayland), ainsi que « zenity » ou « kdialog »
+pour les fenêtres de choix de fichiers.
+
+Installer
+1. Extrayez le zip.
+2. Ouvrez un terminal dans le dossier « GifScreen ».
+3. Tapez : sh Lancer_Linux.sh
+4. Cliquez sur « Installer ».
+L'application apparaît ensuite dans le menu des applications : « GifScreen ».
+
+Mettre à jour (depuis une ancienne version ou la bêta)
+Onglet « Mises à jour » > « Vérifier les mises à jour » > « Mettre à jour
+maintenant ». Sinon : lancez « sh Lancer_Linux.sh » depuis le nouveau
+dossier, puis « Mettre à jour ».
+
+Désinstaller
+Dans l'application : Général > Application > « Désinstaller… ».
+
+
+VÉRIFIER QUE LE FICHIER EST BIEN L'ORIGINAL (empreinte SHA-256)
+
+Windows (dans PowerShell) :  Get-FileHash "chemin du fichier"
+Linux :                      sha256sum "chemin du fichier"
+
+GifScreen Windows et Linux.zip
+  83502cdd34aecd2a949a120116862cf173c1d881b50b2cad03d440b131ba4c0c
+GifScreen.exe
+  eacb566b72156c741514b2fc57106aa27d3208aff8b8275229978b4cc29f49ff
+GifScreen (Linux)
+  7f4d4284da0484d3c50ef19e6e4c1df72db34236076bef24c92bc9f34568138c
+
+Signature des mises à jour (vérifiée par l'application)
+  30ace820f9e878e5280c7753abf37e1ce890509395bdda2c44439694bafc9a0976b7d1c5d678f85dd92db93dad795881dc5885c9d47f6dc58ee06b84c9756909
+
+Si une empreinte est différente, n'ouvrez pas le fichier.
+
+
+BON À SAVOIR
+
+- « Continuer sans installer » permet d'essayer sans rien installer.
+- La désinstallation retire l'application et ses réglages. Vos GIF sont gardés.
+  Pour conserver les réglages : Général > Bibliothèque >
+  « Enregistrer dans un fichier… » avant de désinstaller.
+- Les vidéos et le détourage par IA demandent un téléchargement, proposé par
+  l'application au moment voulu.

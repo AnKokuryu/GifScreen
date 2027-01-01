@@ -140,7 +140,7 @@ Le détail est dans la [notice d'installation](Installation%20GifScreen.txt), av
 
 ## Mettre à jour
 
-Une fois l'application installée : onglet « Mises à jour » > « Mettre à jour en un clic ». La nouvelle version est téléchargée, vérifiée puis installée toute seule.
+Une fois l'application installée : onglet « Mises à jour ». Le bouton « Mettre à jour » apparaît seulement quand une nouvelle version existe ; un clic la télécharge, la vérifie et l'installe.
 
 ## Licence
 

@@ -5,14 +5,14 @@ version Linux.
 
 La liste de tout ce que fait l'application est dans « Description GifScreen.txt ».
 Mise à jour en un clic (application installée) : onglet « Mises à jour » >
-« Mettre à jour en un clic ». L'application télécharge la nouvelle version depuis
+« Mettre à jour ». L'application télécharge la nouvelle version depuis
 GitHub, vérifie sa signature et l'installe : rien à télécharger à la main.
 
 OÙ TROUVER QUOI DANS L'APPLICATION
 
 - Vérifier les mises à jour et lire les nouveautés : onglet « Mises à jour ».
 - Installer une nouvelle version en un clic (application installée) : onglet
-  « Mises à jour » > « Vérifier les mises à jour » > « Mettre à jour maintenant ».
+  « Mises à jour » > « Mettre à jour » (visible seulement s'il y a une nouvelle version).
 - Revenir à la version d'avant (après une mise à jour) : onglet « Mises à jour ».
 - Coller une image ou des fichiers copiés : Bibliothèque > « Coller une image ».
 - Changer de PC : Général > Bibliothèque > « Emporter ses réglages ».
@@ -36,8 +36,9 @@ ordinateur » : vérifiez d'abord l'empreinte (voir plus bas), puis cliquez sur
 « Informations complémentaires » > « Exécuter quand même ».
 
 Mettre à jour (depuis une ancienne version ou la bêta)
-Onglet « Mises à jour » > « Vérifier les mises à jour » > « Mettre à jour
-maintenant ». Sinon : lancez le nouveau GifScreen.exe et
+Onglet « Mises à jour » > « Mettre à jour » (le bouton n'est là que si une
+nouvelle version existe).
+Pour remplacer la même version ou une ancienne : lancez le nouveau GifScreen.exe et
 cliquez sur « Mettre à jour ».
 Vos GIF et vos réglages sont conservés.
 
@@ -59,8 +60,9 @@ Installer
 L'application apparaît ensuite dans le menu des applications : « GifScreen ».
 
 Mettre à jour (depuis une ancienne version ou la bêta)
-Onglet « Mises à jour » > « Vérifier les mises à jour » > « Mettre à jour
-maintenant ». Sinon : lancez « sh Lancer_Linux.sh » depuis le nouveau
+Onglet « Mises à jour » > « Mettre à jour » (le bouton n'est là que si une
+nouvelle version existe).
+Pour remplacer la même version ou une ancienne : lancez « sh Lancer_Linux.sh » depuis le nouveau
 dossier, puis « Mettre à jour ».
 
 Désinstaller
@@ -73,14 +75,14 @@ Windows (dans PowerShell) :  Get-FileHash "chemin du fichier"
 Linux :                      sha256sum "chemin du fichier"
 
 GifScreen Windows et Linux.zip
-  6972782997cf28d122e48ed3d5c244c688da55046f38b2a75307b083d7dc372d
+  d931ea4e3f98f3798235e139832ab3547f84c8e0fd2740a7d1966757970ef408
 GifScreen.exe
-  d2be9f5cd9d2d07579b5f45a99f333c16b13994ae83eb197ccc89a4ce4816d59
+  744730147c0542cc4a3e48c0aae7035bb7d3c9026288cf2b92dfe2f32dfbd69c
 GifScreen (Linux)
-  d792334b9fc2b4056456f1f831f0af9600b66e1498e888016373500dab36ca98
+  1f0cf6bd44283c7e65bcacf2cade092896c79bf863caa318264dcb81b7eb5915
 
 Signature des mises à jour (vérifiée par l'application)
-  b12fc1577a649f0fc1dcabab266ad733d324486e66e15574cb3cd31383302de55ce914f945eba2fba87b2024da1cc6744faeeeb4bdb8696558fbf7ab5b8ec50e
+  f92af60e3ee3a0e4b7b6aaa96af76b8d68efb76e1eacd36e0e898c5f04608ba0ae9f31788e65cabd9a170534917f6de2d17461e7d592d6b5042d5e56f281c502
 
 Si une empreinte est différente, n'ouvrez pas le fichier.
 

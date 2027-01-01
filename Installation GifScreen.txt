@@ -1,12 +1,16 @@
-﻿INSTALLER GIFSCREEN 1
+﻿INSTALLER GIFSCREEN 1.1
 
 Le fichier « GifScreen Windows et Linux.zip » contient la version Windows et la
 version Linux.
 
+Nouveautés de la 1.1 :
+- Les nouveautés d'une version s'affichent avant de l'installer.
+- Barre de progression pendant le téléchargement.
+- Profils de saison, affichés tout seuls entre deux dates.
+- Ajout d'un GIF ou d'une vidéo par son lien.
+- Packs : partager un profil avec ses GIF.
+
 La liste de tout ce que fait l'application est dans « Description GifScreen.txt ».
-Mise à jour en un clic (application installée) : onglet « Mises à jour » >
-« Mettre à jour ». L'application télécharge la nouvelle version depuis
-GitHub, vérifie sa signature et l'installe : rien à télécharger à la main.
 
 OÙ TROUVER QUOI DANS L'APPLICATION
 
@@ -38,6 +42,8 @@ ordinateur » : vérifiez d'abord l'empreinte (voir plus bas), puis cliquez sur
 Mettre à jour (depuis une ancienne version ou la bêta)
 Onglet « Mises à jour » > « Mettre à jour » (le bouton n'est là que si une
 nouvelle version existe).
+Si vous aviez choisi un dossier de mises à jour dans la 1.0, cliquez d'abord
+sur « Oublier ce dossier ».
 Pour remplacer la même version ou une ancienne : lancez le nouveau GifScreen.exe et
 cliquez sur « Mettre à jour ».
 Vos GIF et vos réglages sont conservés.
@@ -62,6 +68,8 @@ L'application apparaît ensuite dans le menu des applications : « GifScreen ».
 Mettre à jour (depuis une ancienne version ou la bêta)
 Onglet « Mises à jour » > « Mettre à jour » (le bouton n'est là que si une
 nouvelle version existe).
+Si vous aviez choisi un dossier de mises à jour dans la 1.0, cliquez d'abord
+sur « Oublier ce dossier ».
 Pour remplacer la même version ou une ancienne : lancez « sh Lancer_Linux.sh » depuis le nouveau
 dossier, puis « Mettre à jour ».
 
@@ -75,14 +83,20 @@ Windows (dans PowerShell) :  Get-FileHash "chemin du fichier"
 Linux :                      sha256sum "chemin du fichier"
 
 GifScreen Windows et Linux.zip
-  d931ea4e3f98f3798235e139832ab3547f84c8e0fd2740a7d1966757970ef408
+  7530fe7c77a85222f01fefbf1c251c83cc7e48ee6ba124a85fa7ea7cb5f136e4
 GifScreen.exe
-  744730147c0542cc4a3e48c0aae7035bb7d3c9026288cf2b92dfe2f32dfbd69c
+  26a854819a52318f685bebf8e1a7e5800dbdd89793ca67fbae7bfddc0473961b
 GifScreen (Linux)
-  1f0cf6bd44283c7e65bcacf2cade092896c79bf863caa318264dcb81b7eb5915
+  b560be189c391a463f47a25bc5a16c6d0f99126fce082b29a0e319d45b7ea62b
+
+Taille du paquet (octets)
+  8279155
+
+Taille du paquet (octets)
+  8314326
 
 Signature des mises à jour (vérifiée par l'application)
-  f92af60e3ee3a0e4b7b6aaa96af76b8d68efb76e1eacd36e0e898c5f04608ba0ae9f31788e65cabd9a170534917f6de2d17461e7d592d6b5042d5e56f281c502
+  849385508df73f0f340f264d64a5efdcafcdba77314e93e7add192a183f022a3155a932be4b9590eea0acf79397f2daf18bc461fd7482cdfade780088072af06
 
 Si une empreinte est différente, n'ouvrez pas le fichier.
 

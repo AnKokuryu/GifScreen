@@ -3,7 +3,7 @@
 GifScreen affiche vos GIF, images et vidéos par-dessus l'écran de votre ordinateur.
 Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme, sans compte, sans publicité, sans statistiques envoyées. Interface en français, anglais, espagnol et allemand.
 
-**[⬇ Télécharger GifScreen 1.0](https://raw.githubusercontent.com/AnKokuryu/GifScreen/v1.0/GifScreen%20Windows%20et%20Linux.zip)** · [Notice d'installation](Installation%20GifScreen.txt) · [Toutes les versions](../../releases)
+**[⬇ Télécharger GifScreen 1.1](https://raw.githubusercontent.com/AnKokuryu/GifScreen/main/GifScreen%20Windows%20et%20Linux.zip)** · [Notice d'installation](Installation%20GifScreen.txt) · [Toutes les versions](../../releases)
 
 ![Des GIF posés sur l'écran et la fenêtre de GifScreen](../medias/ecran.png?raw=true)
 
@@ -27,6 +27,7 @@ Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme
 - Vidéos sans le son : MP4, WebM, MOV, MKV, AVI (FFmpeg, proposé au besoin).
 - Jusqu'à 100 éléments à la fois, toujours au premier plan ou non.
 - Ajout par bouton, glisser-déposer ou collage (Ctrl+V).
+- Ajout d'un GIF ou d'une vidéo par son lien.
 - Menu rapide au clic droit : pause, masquer, figer, taille, opacité, favoris,
   détourage, ajout, paramètres, fermer, quitter.
 - Icône près de l'horloge.
@@ -88,7 +89,9 @@ Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme
 - Actions sur tous les GIF : pause, masquer, figer, opacité.
 - Alignement sur un bord ou rangement en grille.
 - Quatre groupes déplacés, redimensionnés et masqués ensemble.
-- Jusqu'à 12 profils de disposition, avec affichage automatique à une heure.
+- Jusqu'à 12 profils de disposition, avec affichage automatique à une heure,
+  et profils de saison entre deux dates.
+- Packs : partager un profil avec ses GIF.
 - Jeux : reconnaissance des jeux lancés, profil par jeu et GIF proposés.
   Tout reste sur votre ordinateur.
 
@@ -115,6 +118,7 @@ Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme
 - Installation, mise à jour et désinstallation depuis l'application.
 - Mise à jour en un clic, depuis GitHub ou un dossier de votre PC, avec
   vérification de la signature et de l'empreinte.
+- Nouveautés d'une version affichées avant de l'installer, barre de progression.
 - Retour à la version d'avant.
 
 

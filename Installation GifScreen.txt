@@ -1,12 +1,17 @@
-﻿INSTALLER GIFSCREEN 1.0
+﻿INSTALLER GIFSCREEN 1.1
 
 Le fichier « GifScreen Windows et Linux.zip » contient la version Windows et la
 version Linux.
 
+Nouveautés de la 1.1 :
+- Bouton « Signaler un bug » (signalement GitHub que vous validez).
+- Les nouveautés d'une version s'affichent avant de l'installer.
+- Barre de progression pendant le téléchargement.
+- Profils de saison, affichés tout seuls entre deux dates.
+- Ajout d'un GIF ou d'une vidéo par son lien.
+- Packs : partager un profil avec ses GIF.
+
 La liste de tout ce que fait l'application est sur la page GitHub du projet.
-Mise à jour en un clic (application installée) : onglet « Mises à jour » >
-« Mettre à jour ». L'application télécharge la nouvelle version depuis
-GitHub, vérifie sa signature et l'installe : rien à télécharger à la main.
 
 OÙ TROUVER QUOI DANS L'APPLICATION
 
@@ -77,17 +82,20 @@ Windows (dans PowerShell) :  Get-FileHash "chemin du fichier"
 Linux :                      sha256sum "chemin du fichier"
 
 GifScreen Windows et Linux.zip
-  90bbccc0b0cf0464eaabdf3676b2af781da424843e3ec46af48d46f54843585e
+  422e00f0ad2f00aec6f4163b8b5fa3746efefd698d96e003d82b5aa06fbf0813
 GifScreen.exe
-  3bdbe0ada361e62128c80bc6567a75fa815dfb452d93778f549f6c7ecd9b0b48
+  9c42646270281b526045730a74f2fda9eb3b2d32cb364f3d717e80a7ad64ee05
 GifScreen (Linux)
-  a38f10279aa4f2cef6f0a0b8cfc1ac4e95c2588a160142d5b0b643a410f5ca7a
+  317a9a2f2a79b253d9a90d19c048fad542b9fd1429c390c62b905be025acc525
 
 Taille du paquet (octets)
-  8284816
+  8317345
+
+Signature des nouveautés (vérifiée par l'application)
+  e157a6e4c5a27f8af421a73ed7a7e0239f54102608fb26da4a59443b011741e8f8bb43282ac236b113561c0ae4edb842c5f3983b92d984b6e3b3030480c17107
 
 Signature des mises à jour (vérifiée par l'application)
-  b30cbd1c9feb34872148ef0a6b268dfdfd01021a706c9fbd0bdb3ff9a06f91fd99d5d8a3e0fd4f2a71dab1a20087e6500e859d4bd3a968427a8464752e13bf04
+  b0e8177688a26ef11fb46d976bd30e6549c16416178574b49b2e0a5a20c1579c522b63f92ad8920e73d5dfee33f87c56a24d0a419d4f38c2e1f9132e14827e0f
 
 Si une empreinte est différente, n'ouvrez pas le fichier.
 

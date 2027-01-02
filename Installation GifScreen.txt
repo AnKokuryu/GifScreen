@@ -1,12 +1,17 @@
-﻿INSTALLER GIFSCREEN 1.0
+﻿INSTALLER GIFSCREEN 1.1
 
 Le fichier « GifScreen Windows et Linux.zip » contient la version Windows et la
 version Linux.
 
+Nouveautés de la 1.1 :
+- Signaler un bug : formulaire dans l'application, et page GitHub dans Infos.
+- Les nouveautés d'une version s'affichent avant de l'installer.
+- Barre de progression pendant le téléchargement.
+- Profils de saison, affichés tout seuls entre deux dates.
+- Ajout d'un GIF ou d'une vidéo par son lien.
+- Packs : partager un profil avec ses GIF.
+
 La liste de tout ce que fait l'application est sur la page GitHub du projet.
-Mise à jour en un clic (application installée) : onglet « Mises à jour » >
-« Mettre à jour ». L'application télécharge la nouvelle version depuis
-GitHub, vérifie sa signature et l'installe : rien à télécharger à la main.
 
 OÙ TROUVER QUOI DANS L'APPLICATION
 
@@ -79,17 +84,20 @@ Windows (dans PowerShell) :  Get-FileHash "chemin du fichier"
 Linux :                      sha256sum "chemin du fichier"
 
 GifScreen Windows et Linux.zip
-  2c6c90a26aa253d8fb6bca6299dc5021c5f7ed9e749fe22d3f60009fbdce7490
+  0e8ad35c534c2a1d83a3cc29cd05ee7b2d41e8e6ed8522e0e1cd21a49e749276
 GifScreen.exe
-  45b020c76a8fcd4a23d7e386c6aeeef75792a8bdeb54efe2d6e41c804b206920
+  330bfee37c11d52aff08de42b7abf5734f0631f5a287437047defbbe8ac0f0b2
 GifScreen (Linux)
-  07fdd8e818384f9dc14c3513922998ae284f7aa36833bef4f91979f62cf6668e
+  fe913b367e2b2a3497bda0047d62ba1a5b53fe89ee689133738c19e080f2cbc5
 
 Taille du paquet (octets)
-  8549771
+  8585085
+
+Signature des nouveautés (vérifiée par l'application)
+  589de63f906f90e50b70ca69b90ce746856bd341b7e909e7c9eac2c6769c37d3acd5192715c60e88eb44ba60c8b534f8f828d385d182f96364be4940e2c90901
 
 Signature des mises à jour (vérifiée par l'application)
-  0609bb936a3655437f71d0baf8ca7caf0d03b08ccbe326212a5b2ae526e38b509bb6628a3ea33e4e465cfb2b9b0a61761a8d89c762318dc7ebce9d89df2b870e
+  e0098ef2ff26ddcecc43f7812300c930bcb729c3cb6ab83c284dc9510696be83b2ce0845271a7808bf88011db64f96c0159b07555b176204f85d227c9a03fa0d
 
 Si une empreinte est différente, n'ouvrez pas le fichier.
 

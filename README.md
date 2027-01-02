@@ -3,7 +3,7 @@
 GifScreen affiche vos GIF, images et vidéos par-dessus l'écran de votre ordinateur.
 Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme, sans compte, sans publicité, sans statistiques envoyées. Interface en français, anglais, espagnol et allemand.
 
-**[⬇ Télécharger GifScreen 1.2](https://raw.githubusercontent.com/AnKokuryu/GifScreen/main/GifScreen%20Windows%20et%20Linux.zip)** · [Notice d'installation](Installation%20GifScreen.txt) · [Toutes les versions](../../releases)
+**[⬇ Télécharger GifScreen 1.2](https://github.com/AnKokuryu/GifScreen/raw/v1.2/GifScreen%20Windows%20et%20Linux.zip)** · [Notice d'installation](Installation%20GifScreen.txt) · [Toutes les versions](../../releases)
 
 ![Des GIF posés sur l'écran et la fenêtre de GifScreen](../medias/ecran.png?raw=true)
 

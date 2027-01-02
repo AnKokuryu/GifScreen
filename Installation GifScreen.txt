@@ -90,20 +90,20 @@ Windows (dans PowerShell) :  Get-FileHash "chemin du fichier"
 Linux :                      sha256sum "chemin du fichier"
 
 GifScreen Windows et Linux.zip
-  3cd2b89d081f83d573421018474878912033b3c5b2267949f92be8db9ec82521
+  923c96b849df57362e9894b80ec03ef471817786be9d5669a1f7255e4d166ec4
 GifScreen.exe
-  b81cfc059bf202b2a6b247745387b28de311ea2af447af74f330e0b4af8b1b1d
+  bf16219452791d1dabcc7d449b811babe4532ee56ced12a0a1131742711663f7
 GifScreen (Linux)
-  900d9aa2e8fcff944907de76e0c82512eddc1274e0af70c719fbe5c98734939c
+  3261138371744391e959c490bd8e3660d3ad28675478576e0e117ce2cfd13b81
 
 Taille du paquet (octets)
-  11332064
+  11581319
 
 Signature des nouveautés (vérifiée par l'application)
   765865c70a995ea0acec99e1f45a0dd5e1fcce96db6207145cd0936aa8dc9c92e2ed4a9fbe12976ed648c448872bcd0a9c2b9f43baeba08cf8bab40a051b140e
 
 Signature des mises à jour (vérifiée par l'application)
-  1c4478bef2b130746ade44fbe22dac6cb97e476ba09615b6a8acf2e6aa875625a3ab2a783e3f65859ec63bb91b219678a78762e99868e9888883849d81f4bc00
+  79524f80be0df74c27bb125199c49648aac278db47da294a9d1b0fa1a59884dcf0a435a247e3664e960006bf40aae92f2d2ca73a0a7eb8dfc824c2cb9986e20c
 
 Si une empreinte est différente, n'ouvrez pas le fichier.
 

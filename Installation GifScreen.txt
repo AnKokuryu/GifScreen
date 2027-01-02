@@ -1,23 +1,12 @@
-﻿INSTALLER GIFSCREEN 1.2
+﻿INSTALLER GIFSCREEN 1.0
 
 Le fichier « GifScreen Windows et Linux.zip » contient la version Windows et la
 version Linux.
 
-Nouveautés de la 1.2 :
-- Signaler un bug : formulaire dans l'application, et page GitHub dans Infos.
-- Profils : dupliquer, renommer, ordonner et choisir celui du démarrage.
-- Mémoire de chaque GIF, allègement en un clic, alerte pour un fichier très lourd.
-- Même taille, boucles synchronisées et réglages copiés sur des GIF choisis.
-- Plusieurs fichiers affichés d'un coup, contenu d'un pack montré avant ajout.
-- Fichiers déplacés retrouvés, et fond de couleur unie rendu transparent sans IA.
-- Export en WebP animé, avec la demi-transparence.
-- Journal des erreurs, nettoyage des fichiers temporaires et GIF plus légers.
-- Liens vers le réseau local refusés, et texte des nouveautés signé.
-- Un GIF abîmé qui pouvait fermer l'application est maintenant refusé.
-- Vidéo bloquée arrêtée après un délai, réponses de mise à jour limitées en taille.
-- Bibliothèque d'interface mise à jour : un composant abandonné est retiré.
-
-La liste de tout ce que fait l'application est dans « Description GifScreen.txt ».
+La liste de tout ce que fait l'application est sur la page GitHub du projet.
+Mise à jour en un clic (application installée) : onglet « Mises à jour » >
+« Mettre à jour ». L'application télécharge la nouvelle version depuis
+GitHub, vérifie sa signature et l'installe : rien à télécharger à la main.
 
 OÙ TROUVER QUOI DANS L'APPLICATION
 
@@ -90,20 +79,17 @@ Windows (dans PowerShell) :  Get-FileHash "chemin du fichier"
 Linux :                      sha256sum "chemin du fichier"
 
 GifScreen Windows et Linux.zip
-  3cd2b89d081f83d573421018474878912033b3c5b2267949f92be8db9ec82521
+  2c6c90a26aa253d8fb6bca6299dc5021c5f7ed9e749fe22d3f60009fbdce7490
 GifScreen.exe
-  b81cfc059bf202b2a6b247745387b28de311ea2af447af74f330e0b4af8b1b1d
+  45b020c76a8fcd4a23d7e386c6aeeef75792a8bdeb54efe2d6e41c804b206920
 GifScreen (Linux)
-  900d9aa2e8fcff944907de76e0c82512eddc1274e0af70c719fbe5c98734939c
+  07fdd8e818384f9dc14c3513922998ae284f7aa36833bef4f91979f62cf6668e
 
 Taille du paquet (octets)
-  11332064
-
-Signature des nouveautés (vérifiée par l'application)
-  765865c70a995ea0acec99e1f45a0dd5e1fcce96db6207145cd0936aa8dc9c92e2ed4a9fbe12976ed648c448872bcd0a9c2b9f43baeba08cf8bab40a051b140e
+  8549771
 
 Signature des mises à jour (vérifiée par l'application)
-  1c4478bef2b130746ade44fbe22dac6cb97e476ba09615b6a8acf2e6aa875625a3ab2a783e3f65859ec63bb91b219678a78762e99868e9888883849d81f4bc00
+  0609bb936a3655437f71d0baf8ca7caf0d03b08ccbe326212a5b2ae526e38b509bb6628a3ea33e4e465cfb2b9b0a61761a8d89c762318dc7ebce9d89df2b870e
 
 Si une empreinte est différente, n'ouvrez pas le fichier.
 

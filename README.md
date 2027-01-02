@@ -3,7 +3,7 @@
 GifScreen affiche vos GIF, images et vidéos par-dessus l'écran de votre ordinateur.
 Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme, sans compte, sans publicité, sans statistiques envoyées. Interface en français, anglais, espagnol et allemand.
 
-**[⬇ Télécharger GifScreen 1.1](https://raw.githubusercontent.com/AnKokuryu/GifScreen/main/GifScreen%20Windows%20et%20Linux.zip)** · [Notice d'installation](Installation%20GifScreen.txt) · [Toutes les versions](../../releases)
+**[⬇ Télécharger GifScreen 1.2](https://raw.githubusercontent.com/AnKokuryu/GifScreen/main/GifScreen%20Windows%20et%20Linux.zip)** · [Notice d'installation](Installation%20GifScreen.txt) · [Toutes les versions](../../releases)
 
 ![Des GIF posés sur l'écran et la fenêtre de GifScreen](../medias/ecran.png?raw=true)
 
@@ -39,6 +39,7 @@ Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme
 - Tri par nom, date d'ajout ou taille ; recherche.
 - Favoris, fichiers récents, étiquettes et affichage de tout un classement.
 - Renommage et fiche de chaque fichier (dimensions, durée, poids, mémoire).
+- Plusieurs fichiers affichés d'un coup ; fichiers déplacés retrouvés.
 - Recherche des doublons et envoi des copies en trop à la corbeille.
 
 
@@ -57,7 +58,9 @@ Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme
 - Qualité d'animation : toutes les images, 30 ou 15 images par seconde.
 - Alléger un gros GIF (l'original est gardé).
 - Dupliquer, copier les réglages sur tous, changer de fichier, réinitialiser.
-- Exporter en GIF tel qu'il est affiché.
+- Exporter en GIF tel qu'il est affiché, ou en WebP animé.
+- Fond de couleur unie rendu transparent, sans IA.
+- Réglages copiés sur des GIF choisis, même taille et boucles synchronisées.
 
 
 ## Mouvements
@@ -91,7 +94,8 @@ Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme
 - Quatre groupes déplacés, redimensionnés et masqués ensemble.
 - Jusqu'à 12 profils de disposition, avec affichage automatique à une heure,
   et profils de saison entre deux dates.
-- Packs : partager un profil avec ses GIF.
+- Profils à dupliquer, renommer, ordonner ; choix de celui du démarrage.
+- Packs : partager un profil avec ses GIF, contenu montré avant ajout.
 - Jeux : reconnaissance des jeux lancés, profil par jeu et GIF proposés.
   Tout reste sur votre ordinateur.
 
@@ -108,6 +112,7 @@ Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme
 
 - Économie sur batterie.
 - Consommation du processeur et de la mémoire affichée dans Général > Infos.
+- Mémoire de chaque GIF, et allègement des GIF trop lourds en un clic.
 
 
 ## Sauvegardes et mises à jour
@@ -128,6 +133,12 @@ Windows 10 ou 11 (64 bits) et Linux 64 bits (X11 ou XWayland). Un seul programme
 - Bouton « Signaler un bug » : formulaire dans l'application, envoyé en validant
   sur GitHub (version et système ajoutés).
 - Accès à la page GitHub, aux versions et aux bugs dans Général > Infos.
+
+
+## Sécurité
+
+- Fichiers abîmés refusés ; vidéo bloquée arrêtée après un délai.
+- Liens vers le réseau local refusés.
 
 
 ## Limites

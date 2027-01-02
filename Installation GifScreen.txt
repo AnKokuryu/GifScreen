@@ -1,17 +1,23 @@
-﻿INSTALLER GIFSCREEN 1.1
+﻿INSTALLER GIFSCREEN 1.2
 
 Le fichier « GifScreen Windows et Linux.zip » contient la version Windows et la
 version Linux.
 
-Nouveautés de la 1.1 :
+Nouveautés de la 1.2 :
 - Signaler un bug : formulaire dans l'application, et page GitHub dans Infos.
-- Les nouveautés d'une version s'affichent avant de l'installer.
-- Barre de progression pendant le téléchargement.
-- Profils de saison, affichés tout seuls entre deux dates.
-- Ajout d'un GIF ou d'une vidéo par son lien.
-- Packs : partager un profil avec ses GIF.
+- Profils : dupliquer, renommer, ordonner et choisir celui du démarrage.
+- Mémoire de chaque GIF, allègement en un clic, alerte pour un fichier très lourd.
+- Même taille, boucles synchronisées et réglages copiés sur des GIF choisis.
+- Plusieurs fichiers affichés d'un coup, contenu d'un pack montré avant ajout.
+- Fichiers déplacés retrouvés, et fond de couleur unie rendu transparent sans IA.
+- Export en WebP animé, avec la demi-transparence.
+- Journal des erreurs, nettoyage des fichiers temporaires et GIF plus légers.
+- Liens vers le réseau local refusés, et texte des nouveautés signé.
+- Un GIF abîmé qui pouvait fermer l'application est maintenant refusé.
+- Vidéo bloquée arrêtée après un délai, réponses de mise à jour limitées en taille.
+- Bibliothèque d'interface mise à jour : un composant abandonné est retiré.
 
-La liste de tout ce que fait l'application est sur la page GitHub du projet.
+La liste de tout ce que fait l'application est dans « Description GifScreen.txt ».
 
 OÙ TROUVER QUOI DANS L'APPLICATION
 
@@ -84,20 +90,20 @@ Windows (dans PowerShell) :  Get-FileHash "chemin du fichier"
 Linux :                      sha256sum "chemin du fichier"
 
 GifScreen Windows et Linux.zip
-  0e8ad35c534c2a1d83a3cc29cd05ee7b2d41e8e6ed8522e0e1cd21a49e749276
+  923c96b849df57362e9894b80ec03ef471817786be9d5669a1f7255e4d166ec4
 GifScreen.exe
-  330bfee37c11d52aff08de42b7abf5734f0631f5a287437047defbbe8ac0f0b2
+  bf16219452791d1dabcc7d449b811babe4532ee56ced12a0a1131742711663f7
 GifScreen (Linux)
-  fe913b367e2b2a3497bda0047d62ba1a5b53fe89ee689133738c19e080f2cbc5
+  3261138371744391e959c490bd8e3660d3ad28675478576e0e117ce2cfd13b81
 
 Taille du paquet (octets)
-  8585085
+  11581319
 
 Signature des nouveautés (vérifiée par l'application)
-  589de63f906f90e50b70ca69b90ce746856bd341b7e909e7c9eac2c6769c37d3acd5192715c60e88eb44ba60c8b534f8f828d385d182f96364be4940e2c90901
+  765865c70a995ea0acec99e1f45a0dd5e1fcce96db6207145cd0936aa8dc9c92e2ed4a9fbe12976ed648c448872bcd0a9c2b9f43baeba08cf8bab40a051b140e
 
 Signature des mises à jour (vérifiée par l'application)
-  e0098ef2ff26ddcecc43f7812300c930bcb729c3cb6ab83c284dc9510696be83b2ce0845271a7808bf88011db64f96c0159b07555b176204f85d227c9a03fa0d
+  79524f80be0df74c27bb125199c49648aac278db47da294a9d1b0fa1a59884dcf0a435a247e3664e960006bf40aae92f2d2ca73a0a7eb8dfc824c2cb9986e20c
 
 Si une empreinte est différente, n'ouvrez pas le fichier.
 
